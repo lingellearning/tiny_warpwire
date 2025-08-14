@@ -1,0 +1,203 @@
+# -----------------------
+# OS / Filesystem noise
+# -----------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# -----------------------
+# Editors / IDEs
+# -----------------------
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# -----------------------
+# Logs & debug
+# -----------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+
+# -----------------------
+# Environment / secrets
+# -----------------------
+.env
+.env.*
+.envrc
+*.key
+*.pem
+*.p12
+*.crt
+
+# -----------------------
+# Node / JS / TS
+# -----------------------
+node_modules/
+bower_components/
+dist/
+build/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+out/
+.bun/
+coverage/
+storybook-static/
+.vite/
+vite.svg
+
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+.dist-info/
+build/
+dist/
+pip-wheel-metadata/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.ipynb_checkpoints
+
+# -----------------------
+# Java / JVM
+# -----------------------
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+.gradle-cache/
+out/
+hs_err_pid*
+
+# -----------------------
+# .NET
+# -----------------------
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+TestResult*/
+
+# -----------------------
+# Go
+# -----------------------
+*.test
+*.out
+coverage.*
+
+# -----------------------
+# Rust
+# -----------------------
+target/
+
+# -----------------------
+# Ruby
+# -----------------------
+.bundle/
+vendor/bundle/
+log/
+tmp/
+.byebug_history
+coverage/
+
+# -----------------------
+# PHP / Composer
+# -----------------------
+vendor/
+composer.phar
+
+# -----------------------
+# Swift / iOS / Xcode
+# -----------------------
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/*/xcuserdata/
+*.xcuserstate
+.swiftpm/
+.SwiftPM/
+
+# -----------------------
+# Android
+# -----------------------
+.gradle/
+local.properties
+*.iml
+captures/
+
+# -----------------------
+# CocoaPods
+# -----------------------
+Pods/
+
+# -----------------------
+# Docker
+# -----------------------
+.docker/
+docker-compose.override.yml
+
+# -----------------------
+# Terraform
+# -----------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# -----------------------
+# Databases / caches
+# -----------------------
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.rdb
+
+# -----------------------
+# Temp / swaps / backups
+# -----------------------
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+.sass-cache/
+
